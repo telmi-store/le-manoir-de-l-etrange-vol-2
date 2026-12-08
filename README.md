@@ -1,6 +1,6 @@
 ![Total Download](https://img.shields.io/github/downloads/telmi-store/le-manoir-de-l-etrange-vol-2/total.svg)
 
-# [7+] Le manoir de l'étrange - Vol 2 (FR)
+# [7+] Histoires d'Aventures - Le manoir de l'étrange - Vol 2 (FR)
 
 /!\ ATTENTION /!\ Ce jeu contient des séquences qui peuvent faire peur aux enfants ! Nous vous conseillons de le tester avant de confier cette histoire à votre enfant ! /!\ ATTENTION /!\
 
